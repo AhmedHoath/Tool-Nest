@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "Tool Nest (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "Tool Nest (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
