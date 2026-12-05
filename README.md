@@ -1,6 +1,12 @@
 # Tool Nest
 
-A small Windows app with three tools: a password manager (with generator), a to-do list, and a tabbed notepad.
+Tool Nest is a lightweight Windows desktop app that bundles three everyday tools in one window:
+
+- **Passwords:** save logins, search them by service name, and generate strong random passwords.
+- **To-Do:** a simple task list with a collapsible Completed section.
+- **Notepad:** a basic notepad application similar to Window's Notepad with multiple open files.
+
+Built with C# and WinUI 3 (.NET 8) using Claude AI.
 
 ## Download
 
